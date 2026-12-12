@@ -488,6 +488,7 @@
     "criteria": {
       "minecraft:pillager": "2026-08-12 23:49:09 +0800",
       "minecraft:skeleton": "2026-08-10 22:11:20 +0800",
+      "minecraft:phantom": "2026-12-13 00:01:13 +0800",
       "minecraft:enderman": "2026-08-12 23:24:27 +0800",
       "minecraft:spider": "2026-08-10 22:44:05 +0800",
       "minecraft:zombie": "2026-08-10 22:11:13 +0800",
@@ -2847,6 +2848,18 @@
   "minecraft:recipes/transportation/poplar_boat": {
     "criteria": {
       "in_water": "2026-10-24 13:22:22 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-12-12 23:50:44 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-12-12 23:50:44 +0800"
     },
     "done": true
   },
