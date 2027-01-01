@@ -475,6 +475,7 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "apple": "2027-01-01 18:32:58 +0800",
       "cooked_chicken": "2026-08-10 22:08:23 +0800",
       "rotten_flesh": "2026-08-10 22:28:09 +0800",
       "suspicious_stew": "2026-08-10 23:18:56 +0800",
